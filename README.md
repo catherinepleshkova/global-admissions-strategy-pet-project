@@ -3,7 +3,7 @@
 # Global Admissions Strategy Calculator & Tracker
 ### Персональный калькулятор и трекер стратегии поступления за рубеж (2026–2027)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Открыть_прототип-c59b27?style=for-the-badge&logo=githubpages&logoColor=0a1120)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Открыть_прототип-c59b27?style=for-the-badge&logo=githubpages&logoColor=0a1120)](https://catherinepleshkova.github.io/global-admissions-strategy-pet-project/)
 [![Language](https://img.shields.io/badge/Bilingual-RU_%2F_EN-1e3a8a?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
 [![Domain](https://img.shields.io/badge/Domain-International_Education_Consulting-0f172a?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
 [![Stack](https://img.shields.io/badge/Stack-HTML5_%7C_CSS3_%7C_Vanilla_JS-10b981?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
