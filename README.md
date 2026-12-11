@@ -1,2 +1,64 @@
-# global-admissions-strategy-pet-project
-Интерактивный калькулятор стратегии поступления в зарубежные вузы: расчет бюджета, таймлайн подготовки и чек-лист досье (RU/EN) | Interactive Study Abroad Strategy Calculator &amp; Admissions Tracker (USA, UK, Europe, Asia). Built for high-touch education consulting &amp; VIP client onboarding
+<div align="center">
+
+# Global Admissions Strategy Calculator & Tracker
+### Персональный калькулятор и трекер стратегии поступления за рубеж (2026–2027)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Открыть_прототип-c59b27?style=for-the-badge&logo=githubpages&logoColor=0a1120)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+[![Language](https://img.shields.io/badge/Bilingual-RU_%2F_EN-1e3a8a?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+[![Domain](https://img.shields.io/badge/Domain-International_Education_Consulting-0f172a?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+[![Stack](https://img.shields.io/badge/Stack-HTML5_%7C_CSS3_%7C_Vanilla_JS-10b981?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+
+<br/>
+
+<a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
+  <img src="https://img.shields.io/badge/🚀_ЗАПУСТИТЬ_КАЛЬКУЛЯТОР_ОНЛАЙН-c59b27?style=for-the-badge" alt="Launch App" height="40"/>
+</a>
+
+</div>
+
+---
+
+## 🎯 Бизнес-задача и ценность (Business Case)
+
+В сегменте премиального образовательного консалтинга первая точка контакта с родителями и абитуриентами часто упирается в неопределенность: **сколько стоит год обучения с проживанием, реально ли поступить после 11 класса РФ, какие экзамены нужны и когда начинать подготовку.**
+
+Этот интерактивный веб-прототип решает две задачи одновременно:
+1. **Для клиента (B2C / VIP):** за 30 секунд снимает тревожность, переводит абстрактное желание «учиться за границей» в прозрачную финансовую модель, календарный план (Roadmap) и чек-лист документов.
+2. **Для консультанта и отдела продаж (CRM & Lead-Gen):** работает как интерактивный **лид-магнит** и инструмент первичной диагностики, квалифицируя запрос по бюджету, региону и срокам до передачи заявки в CRM.
+
+---
+
+## ✨ Ключевой функционал
+
+* **Мультирегиональная аналитика (США, Великобритания, Европа, Азия):**
+  * Автоматический расчет вилки годового бюджета (Tuition + Living) в валюте региона (`$`, `£`, `€`).
+  * Оценка вероятности получения стипендий и грантов (Merit-based в США, Chevening в UK, DSU/DAAD в Европе, гранты CSC и HKU/NUS в Азии).
+* **Встроенная экспертиза приемочных комиссий:**
+  * Учет академических ограничений (например, автоматическое предупреждение о необходимости программ *International Foundation / Year One* для выпускников 11 классов РФ при поступлении в Великобританию).
+  * Формирование сбалансированного шорт-листа по формуле **2 Reach / 4 Target / 2 Safety**.
+* **Динамический таймлайн подготовки (Roadmap):**
+  * Адаптация этапов под горизонт планирования клиента (`18+ месяцев`, `12 месяцев`, ускоренный трек `6–8 месяцев`).
+* **Интерактивный трекер готовности досье:**
+  * Чек-лист из 8 обязательных шагов (от перевода GPA и сдачи IELTS/TOEFL до финансовых гарантий для визы) с расчетом процента готовности в реальном времени.
+* **Двуязычный интерфейс (RU / EN) и экспорт в PDF:**
+  * Мгновенное переключение языка без перезагрузки страницы + встроенные `@media print` стили для сохранения персональной стратегии в PDF после консультации.
+
+---
+
+## 🛠 Архитектура и подход
+
+Прототип реализован как **Zero-Dependency Single-Page Application** (чистый HTML5, CSS3 с Glassmorphism-дизайном, Vanilla JavaScript):
+* Не требует бэкенда и платного хостинга — мгновенно разворачивается на **GitHub Pages**.
+* Легко интегрируется с вебхуками **Bitrix24 / amoCRM** для автоматической передачи параметров калькулятора в карточку сделки.
+
+---
+
+<div align="center">
+
+### 👩‍💼 Об авторе проекта
+
+Разработано экспертом в сфере международного образования и образовательного консалтинга (**13+ лет опыта**, координация программ **Fulbright** и **Erasmus+**, опыт работы в США в **Institute of International Education (IIE)**, запуск международных образовательных треков и партнерских сетей в Европе и Азии).
+
+[![GitHub](https://img.shields.io/badge/GitHub-Портфолио_проектов-181717?style=flat-square&logo=github)](https://github.com/YOUR-USERNAME)
+
+</div>
