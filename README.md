@@ -3,9 +3,9 @@
 # Global Admissions Strategy Calculator & Tracker
 ### Персональный калькулятор и трекер стратегии поступления за рубеж (2026–2027)
 
-[![Language](https://img.shields.io/badge/Bilingual-RU_%2F_EN-1e3a8a?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
-[![Domain](https://img.shields.io/badge/Domain-International_Education_Consulting-0f172a?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
-[![Stack](https://img.shields.io/badge/Stack-HTML5_%7C_CSS3_%7C_Vanilla_JS-10b981?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+![Language](https://img.shields.io/badge/Bilingual-RU_%2F_EN-1e3a8a?style=for-the-badge)
+[![Domain](https://img.shields.io/badge/Domain-International_Education_Consulting-0f172a?style=for-the-badge)](https://catherinepleshkova.github.io/global-admissions-strategy-pet-project/)
+![Stack](https://img.shields.io/badge/Stack-HTML5_%7C_CSS3_%7C_Vanilla_JS-10b981?style=for-the-badge)
 
 <br/>
 
@@ -58,6 +58,6 @@
 
 Разработано экспертом в сфере международного образования и образовательного консалтинга (**13+ лет опыта**, координация программ **Fulbright** и **Erasmus+**, опыт работы в США в **Institute of International Education (IIE)**, запуск международных образовательных треков и партнерских сетей в Европе и Азии).
 
-[![GitHub](https://img.shields.io/badge/GitHub-Портфолио_проектов-181717?style=flat-square&logo=github)](https://github.com/YOUR-USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-Портфолио_проектов-181717?style=flat-square&logo=github)](https://github.com/catherinepleshkova)
 
 </div>
